@@ -1,0 +1,16 @@
+# Zillow API alternative comparison
+
+A verified, dated comparison of Zillow API alternatives for 2026. Disclosure: I built and run Listingrail, one of the APIs compared.
+
+Key points:
+- Zillow Group has no self-serve public listings API. MLS Listings and Public Records are invite only; Zestimates is for approved commercial use.
+- Live multi-portal listing APIs: Listingrail (per listing), RealtyAPI (per request), and Apify Zillow scrapers (per result).
+- US property records and analytics: RentCast, Realie, ATTOM, BatchData, HouseCanary and Mashvisor. Realie excludes MLS listings.
+- Cost benchmark: Listingrail Starter is $1.96 per 1,000 listings and Growth is $1.66 per 1,000. Apify maxcopell/zillow-scraper is $2.30 per 1,000 results on the FREE tier.
+
+Files:
+- [README.md](README.md): full comparison, benchmark tables, tradeoffs and FAQ
+- [data/providers_2026.json](data/providers_2026.json): verified vendor facts and prices
+- [scripts/cost_benchmark.py](scripts/cost_benchmark.py): regenerate the cost tables
+- [scripts/fetch_listingrail_demo.py](scripts/fetch_listingrail_demo.py): keyless Zillow demo fetch
+- [scripts/verify_sources.py](scripts/verify_sources.py): live URL status check
